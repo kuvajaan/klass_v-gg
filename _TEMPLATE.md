@@ -1,7 +1,7 @@
-# [Github konto namn]
+# [LinusKarlson]
 
-**Min favorit teknologi:** (t.ex. ett programmeringsspråk, sak, pryl eller uppfinning)
+**Min favorit teknologi: Har Haft mest "roligt" med c++.
 
-**Mitt mål med kursen:** (t.ex. att lära mig Linux, se en robot)
+**Mitt mål med kursen: Bli van med Git.
 
-**En rolig fakt:** (t.ex. Jag läste rubriks kub en gång eller den där gång jag återföddes som en slime)
+**En rolig fakt:Kan Lösa en 3x3 rubiks kub.
