@@ -1,7 +1,6 @@
 # [Github konto namn]
 
-**Min favorit teknologi:** (t.ex. ett programmeringsspråk, sak, pryl eller uppfinning)
+**Min favorit teknologi: Frontend t.ex html,css och javascript(node.js).
+**Mitt mål med kursen:**: lära mig själv skriva kod bättre
 
-**Mitt mål med kursen:** (t.ex. att lära mig Linux, se en robot)
-
-**En rolig fakt:** (t.ex. Jag läste rubriks kub en gång eller den där gång jag återföddes som en slime)
+**En rolig fakt:** jag är int rolig. 
