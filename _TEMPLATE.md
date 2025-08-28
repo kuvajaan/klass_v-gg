@@ -1,7 +1,8 @@
-# [Github konto namn]
+# [Venkywaldek]
 
-**Min favorit teknologi:** (t.ex. ett programmeringsspråk, sak, pryl eller uppfinning)
+**Min favorit teknologi:** (JS nodejs react next js and python, sak, pryl eller uppfinning)
 
-**Mitt mål med kursen:** (t.ex. att lära mig Linux, se en robot)
+**Mitt mål med kursen:** (fullstack webbutvecklare)
 
-**En rolig fakt:** (t.ex. Jag läste rubriks kub en gång eller den där gång jag återföddes som en slime)
+**En rolig fakt:** ( jag kan flera språk )
+**
